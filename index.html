@@ -1,0 +1,205 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101723"><meta name="description" content="Georgia Tech のオンラインCS修士で学べる78科目を日本語で探索する、分野別のインタラクティブなバブルマップ。"><title>OMSCS 科目マップ | Georgia Institute of Technology</title><style>:root{color-scheme:dark;--bg:#0c111b;--panel:#141c2b;--border:#2a3547;--text:#f4f3ef;--muted:#a8b5c8;--gold:#f2ce79;--mono:"IBM Plex Mono",Consolas,monospace;--sans:Inter,"Hiragino Kaku Gothic ProN","Yu Gothic UI",Meiryo,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.55}button,input,a{font:inherit}button,a{touch-action:manipulation}button{color:inherit;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ffe2a5;outline-offset:3px}button:disabled{cursor:default}a{color:var(--gold);text-underline-offset:3px}svg{display:block}.shell{max-width:1510px;margin:auto;padding-inline:clamp(18px,4.4vw,72px)}header{border-bottom:1px solid var(--border);background:#101723}header .shell{min-height:65px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px;color:var(--text);font-weight:650;letter-spacing:-.03em;text-decoration:none}.mark{height:34px;width:34px;background:#edca7a;color:#14202c;border-radius:9px;display:grid;place-items:center}.brand small{font:500 12px var(--mono);color:#adbacd;padding-left:12px;border-left:1px solid #414d5e;letter-spacing:.025em}.helpBtn{border:1px solid var(--border);background:transparent;border-radius:99px;padding:7px 13px;color:#d5ddeb;font-size:14px}.intro{display:flex;justify-content:space-between;gap:24px;align-items:end;padding:32px 0 22px}.uni{font:600 12px var(--mono);letter-spacing:.09em;color:var(--gold);margin:0}.intro h1{font-size:clamp(27px,3vw,46px);letter-spacing:-.045em;margin:4px 0 5px;line-height:1.35}.intro p:last-child{color:var(--muted);margin:0;font-size:15px}.stats{display:flex;gap:22px;flex-shrink:0}.stat{padding-left:16px;border-left:1px solid var(--border)}.stat b{display:block;font:600 clamp(23px,2.4vw,38px)/1.2 var(--mono);color:#fcf3dc}.stat span{font-size:12px;color:var(--muted)}.toolbar{display:flex;gap:12px;align-items:center;margin:3px 0 15px}.search{max-width:460px;flex:1;display:flex;align-items:center;gap:9px;border:1px solid var(--border);border-radius:9px;background:#131c29;padding:0 11px;color:var(--muted);min-width:0}.search input{border:0;outline:0;background:transparent;color:var(--text);width:100%;min-width:0;padding:10px 0;font-size:15px}.search:focus-within{border-color:#c5a966}.search input:focus-visible{outline:none}.search input::placeholder{color:#92a1b6}.clear{height:30px;width:30px;flex-shrink:0;background:none;border:0;color:var(--muted);font-size:20px}.foundation{font-size:14px;display:flex;align-items:center;gap:7px;color:var(--muted);min-height:40px;cursor:pointer}.foundation input{width:17px;height:17px;accent-color:var(--gold)}.mode{margin-left:auto;display:flex;background:#151d2a;border:1px solid var(--border);padding:3px;border-radius:10px}.mode button{border:0;background:transparent;color:var(--muted);border-radius:7px;padding:6px 13px;font-size:14px}.mode button[aria-pressed=true]{background:#334155;color:#fff}.maingrid{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(280px,1fr);gap:16px;align-items:stretch}.card{border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--panel);min-width:0}.maphead,.asidehead{display:flex;align-items:center;gap:8px;min-height:56px;border-bottom:1px solid #2a3444;padding:10px 18px}.crumb,.backlink{border:0;background:transparent;font-size:14px;padding:3px 0;color:var(--muted)}.crumb.can{color:var(--gold);text-decoration:underline;text-underline-offset:3px}.crumb:disabled{color:#f0f3f7}.current{font-size:14px;font-weight:600}.sep{color:#6d7b91}.plot{position:relative;background-color:#111a29;background-image:radial-gradient(#39455790 .75px,transparent .9px);background-size:17px 17px;isolation:isolate;overflow:hidden}.plot:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 40% 48%,#25374a66,transparent 72%)}.bubbleSvg{width:100%;height:clamp(390px,53vh,625px)}.bubble{cursor:pointer;outline:0}.bubble circle{transition:stroke-width .16s,filter .16s}.bubble:hover circle,.bubble:focus circle{stroke:#fff;stroke-width:3;filter:brightness(1.1)}.bubble text{pointer-events:none;text-anchor:middle;fill:#fff;font-weight:700}.bubble .count{font-family:var(--mono);fill:#fafbff;font-weight:400}.mapfoot{color:var(--muted);padding:9px 16px;border-top:1px solid var(--border);font-size:12px;min-height:38px}.asidehead{justify-content:space-between}.asidehead h2{margin:0;font-size:16px}.asidehead .counter{font:12px var(--mono);color:var(--muted)}.sidebody{padding:10px 15px 14px;max-height:clamp(430px,59vh,680px);overflow:auto;scrollbar-width:thin;scrollbar-color:#445267 transparent}.sideRow,.listCourse{display:flex;align-items:center;gap:11px;background:transparent;border:0;border-bottom:1px solid #2a3545;text-align:left;width:100%;padding:9px 1px;line-height:1.45}.sideRow:last-child,.listCourse:last-child{border-bottom:0}.sideRow:hover,.listCourse:hover{background:#1b2737}.dot{width:10px;height:10px;flex-shrink:0;border-radius:50%;background:var(--c)}.rowlabel{flex:1;font-size:14px}.meta{font:12px var(--mono);color:var(--muted)}.icon{width:18px;height:18px;flex-shrink:0}.courseRows .rowlabel{display:flex;flex-direction:column;gap:2px}.sidebody p{color:var(--muted);font-size:14px;margin:9px 0 15px}.sidebody h3{font-size:23px;line-height:1.5;margin:10px 0 3px;letter-spacing:-.03em}.subject-label{color:var(--c);font-size:13px;font-weight:600}.detailcode{font:600 14px var(--mono);margin:15px 0 5px;letter-spacing:.045em}.sidebody .en{font-size:13px;color:#b3bfd1;margin:3px 0 15px}.sidebody .desc{font-size:16px;color:var(--text);line-height:1.8}.statusLine{margin:16px 0;padding:12px 0;border-block:1px solid var(--border);display:flex;justify-content:space-between;gap:10px;font-size:14px}.statusLine span{color:var(--muted)}.source{display:inline-block;margin:3px 0 10px;font-size:14px}.listView{padding:0 17px;overflow:auto;height:clamp(390px,53vh,625px);scrollbar-width:thin}.listView h3{font-size:15px;color:var(--c);margin:14px 0 1px}.listCourse .rowlabel{display:grid;gap:2px}.empty{display:grid;align-content:center;text-align:center;min-height:260px;color:var(--muted);padding:20px}.empty button{margin:12px auto;background:none;color:var(--gold);border:0;text-decoration:underline}.tags{font-size:12px;color:#e9cf92}.pagefoot{display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin:18px 0 34px;font-size:12px;color:var(--muted)}.pagefoot a{color:#bdc9d8}.sources{display:flex;gap:18px}.helpdialog{width:min(490px,calc(100% - 30px));color:var(--text);border-radius:16px;background:#172031;border:1px solid #46546b;padding:22px}.helpdialog::backdrop{background:#05090fba}.helpdialog h2{margin:0;font-size:22px}.helpdialog p{color:#c3cede}.closeHelp{background:#ead093;color:#18202b;border:0;border-radius:8px;padding:7px 18px;margin-top:7px}.sr{position:absolute!important;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}.sidepanel{scroll-margin-top:12px}[hidden]{display:none!important}
+@media(max-width:900px){.maingrid{grid-template-columns:minmax(0,1.75fr) minmax(230px,1fr)}.stats{gap:10px}.stat{padding-left:10px}.brand small{display:none}}
+@media(max-width:700px){.shell{padding-inline:14px}header .shell{min-height:54px}.brand{font-size:15px}.mark{height:29px;width:29px}.helpBtn{font-size:12px}.intro{align-items:start;padding:22px 0 11px;gap:10px;display:block}.intro h1{font-size:27px}.intro p:last-child{font-size:13px}.uni{font-size:10px}.stats{display:none}.toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 8px;margin:0 0 10px}.search{grid-column:1/-1;max-width:none}.foundation{font-size:13px}.mode button{font-size:13px;padding:4px 12px}.maingrid{grid-template-columns:1fr;gap:10px}.maphead,.asidehead{min-height:42px;padding:7px 12px}.bubbleSvg{height:clamp(315px,94vw,465px)}.mapfoot{min-height:30px;padding:6px 10px;font-size:11px}.sidebody{max-height:none}.sideRow{min-height:42px}.listView{height:auto;max-height:430px}.pagefoot{margin:14px 0 24px}.subject-label{margin-top:4px}.card{border-radius:12px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}</style></head><body>
+<header><div class="shell"><a class="brand" href="#" id="brand"><span class="mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="4.4"/><circle cx="16.7" cy="13.5" r="3.4"/><circle cx="8" cy="17" r="2.4"/></svg></span>OMSCS 科目マップ<small>Georgia Tech</small></a><button class="helpBtn" id="help">履修のしくみ</button></div></header>
+<main class="shell"><section class="intro"><div><p class="uni">GEORGIA INSTITUTE OF TECHNOLOGY</p><h1>オンラインCS修士の科目マップ</h1><p>興味のある分野の円をタップして、そこで学べる科目を探索できます。</p></div><div class="stats"><div class="stat"><b>78</b><span>オンライン科目</span></div><div class="stat"><b>9</b><span>学習分野</span></div></div></section>
+<div class="toolbar"><label class="search"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><span class="sr">科目を検索</span><input id="query" type="search" autocomplete="off" placeholder="科目名・番号で検索（例：機械学習、CS 6750）"><button type="button" id="clear" class="clear" aria-label="検索をクリア" hidden>×</button></label><label class="foundation"><input type="checkbox" id="only">指定基礎科目のみ</label><div class="mode" aria-label="表示切替"><button id="mapMode" aria-pressed="true">マップ</button><button id="listMode" aria-pressed="false">一覧</button></div></div>
+<div class="maingrid"><section class="card"><div class="maphead"><button class="crumb" id="home">全分野</button><span id="trail" class="current"></span></div><div id="canvas" class="plot"><svg id="chart" class="bubbleSvg" aria-label="分野と科目のバブルマップ"></svg></div><div class="listView" id="list" hidden></div><div id="noresults" class="empty" hidden><strong>該当する科目がありません</strong><button id="reset">検索・絞り込みを解除</button></div><div class="mapfoot" id="caption" aria-live="polite"></div></section>
+<aside class="card sidepanel" id="side"><div class="asidehead"><h2 id="sideTitle">分野一覧</h2><span class="counter" id="sideCount"></span></div><div id="sideBody" class="sidebody"></div></aside></div>
+<footer class="pagefoot"><span>2026年11月30日掲載分　·　9分野は本マップ独自の分類</span><div class="sources"><a href="https://omscs.gatech.edu/current-courses" target="_blank" rel="noopener noreferrer">公式科目一覧</a><a href="https://sites.gatech.edu/omscsopencourseware/" target="_blank" rel="noopener noreferrer">公開講義</a></div></footer></main>
+<dialog id="guide" class="helpdialog"><h2>履修のしくみ</h2><p>Georgia Tech のオンライン修士課程（OMSCS）は、授業で修了する場合、通常10科目・30単位です。専攻を一つ選び、専攻要件に沿って科目を組み合わせます。</p><p>入学後12か月以内に、指定基礎科目を2科目、それぞれB以上で修める必要があります。「指定基礎科目」は大学の制度上の区分で、授業の難易度とは異なります。</p><p>マップには公式一覧の78科目を収録しました。1単位のセミナーは別枠です。開講学期と空席は大学の時間割で確認してください。</p><p><a href="https://omscs.gatech.edu/degree-requirements" target="_blank" rel="noopener noreferrer">大学の修了要件</a>　<a href="https://omscs.gatech.edu/specializations" target="_blank" rel="noopener noreferrer">公式専攻一覧</a></p><form method="dialog"><button class="closeHelp">閉じる</button></form></dialog>
+<script>
+const groups = [{"id":"ai","title":"AI・機械学習・自然言語","short":"AI・機械学習","labels":["AI・","機械学習"],"color":"#b8a3ff","description":"データから予測する、文章を扱う、試行錯誤で行動を学ぶ。","courses":[{"code":"CS 6601","en":"Artificial Intelligence","ja":"人工知能","desc":"探索や確率的な推論を使い、問題の解き方をプログラムにする。","foundation":true},{"code":"CS 7641","en":"Machine Learning","ja":"機械学習","desc":"正解付きのデータで予測したり、ラベルのないデータのグループを見つけたりする。","foundation":true},{"code":"CS 7643","en":"Deep Learning","ja":"深層学習","desc":"ニューラルネットを組み、誤差から重みを更新して予測を改善する。","foundation":true},{"code":"CS 7650","en":"Natural Language","ja":"自然言語処理","desc":"文章を数値で表し、分類・検索・生成に使う。","foundation":true},{"code":"CS 7642","en":"Reinforcement Learning","ja":"強化学習","desc":"選んだ行動と後から返る報酬を使い、次に何を選ぶとよいかを学ぶ。","foundation":true},{"code":"CS 7637","en":"Knowledge-Based AI","ja":"知識ベースAI","desc":"記憶している事例や概念を手掛かりに推論する仕組みを考える。","foundation":true},{"code":"CS 7646","en":"Machine Learning for Trading","ja":"取引への機械学習の応用","desc":"金融データから取引ルールを組み立て、その結果を評価する。","foundation":true}]},{"id":"human","title":"人間・社会・研究法","short":"人間・社会","labels":["人間・社会","研究法"],"color":"#5edab9","description":"人の考え方を調べ、使いやすいシステムや社会のつながりを研究する。","courses":[{"code":"CS 6750","en":"Human-Computer Interaction","ja":"人間とコンピュータの相互作用（HCI）","desc":"利用者を調べ、画面を試作し、使ってもらって改善する。","foundation":true},{"code":"CS 6795","en":"Introduction to Cognitive Science","ja":"認知科学入門","desc":"人はどう記憶し、学び、推論するのかを複数の学問から考える。","foundation":true},{"code":"CS 7280","en":"Network Science","ja":"ネットワーク科学","desc":"人や組織のつながりをグラフで表し、集団構造や情報の広がりを調べる。","foundation":true},{"code":"CS 6603","en":"AI, Ethics, and Society","ja":"AI・倫理・社会","desc":"モデルの判断に潜む偏りや、利用者と社会への影響を考える。","foundation":true},{"code":"CS 8803 O24","en":"Intro to Research","ja":"研究入門","desc":"研究の問いを定め、先行研究を読み、検証できる計画を立てる。","foundation":false},{"code":"CS 6150","en":"Computing for Good","ja":"社会課題に役立つコンピューティング","desc":"現場の課題に対して、ソフトウェアなどの技術をどう役立てるか考える。","foundation":false},{"code":"CS 6460","en":"Educational Technology","ja":"教育テクノロジー","desc":"学習を支援する技術を題材に、調査・設計・研究に取り組む。","foundation":true},{"code":"CS 7470","en":"Mobile & Ubiquitous Computing","ja":"モバイルとユビキタスコンピューティング","desc":"身の回りにある端末やセンサーと、人の行動との関わりを考える。","foundation":true}]},{"id":"stats","title":"統計・可視化・シミュレーション","short":"統計・可視化","labels":["統計・","可視化"],"color":"#f1c56a","description":"予測がどのくらい不確かかを測り、複雑なデータを比較できる形にする。","courses":[{"code":"ISYE 6420","en":"Bayesian Statistics","ja":"ベイズ統計","desc":"事前の見込みを観測データで更新し、結果の不確かさを確率で示す。","foundation":true},{"code":"ISYE 6414","en":"Regression Analysis","ja":"回帰分析","desc":"ある変数が変化すると、別の変数が平均してどの程度変わるか推定する。","foundation":false},{"code":"ISYE 6402","en":"Time Series Analysis","ja":"時系列分析","desc":"売上や観測値など、時間順のデータの変動を分析する。","foundation":false},{"code":"CSE 6242","en":"Data and Visual Analytics","ja":"データ分析と可視化","desc":"多くのデータを処理し、パターンを探索できるグラフや画面にする。","foundation":true},{"code":"ISYE 6501","en":"Intro to Analytics Modeling","ja":"分析モデリング入門","desc":"予測や分類などの目的に応じ、どんな分析手法を使うかを学ぶ。","foundation":false},{"code":"ISYE 6525","en":"Topics on High-Dimensional Data Analytics","ja":"高次元データ分析","desc":"変数が多数あるデータから、重要な構造や信号を取り出す。","foundation":false},{"code":"ISYE 6644","en":"Simulation and Modeling for Engineering and Science","ja":"工学・科学のシミュレーション","desc":"実際の仕組みを計算モデルで再現し、条件を変えて結果を比べる。","foundation":false},{"code":"ISYE 6669","en":"Deterministic Optimization","ja":"数理最適化","desc":"制約を満たしながら、費用や時間などの目的を最適化する。","foundation":false},{"code":"CSE 6742","en":"Modeling, Simulation, and Military Gaming","ja":"モデリング・シミュレーションと軍事ゲーム","desc":"複数の意思決定を含む状況を、モデルとシミュレーションで表現する。","foundation":false}]},{"id":"software","title":"アルゴリズム・ソフトウェア・データベース","short":"ソフトウェア","labels":["ソフト","ウェア"],"color":"#7abafa","description":"正しく速く動くプログラムを書き、長く運用できる製品にする。","courses":[{"code":"CS 6515","en":"Intro to Graduate Algorithms (formerly CS 8803 GA)","ja":"大学院アルゴリズム入門","desc":"解法が正しい理由と、入力が大きくなったときの計算量を説明する。","foundation":true},{"code":"CS 6300","en":"Software Development Process","ja":"ソフトウェア開発プロセス","desc":"要件を整理し、設計・実装・テストを進める。","foundation":true},{"code":"CS 6310","en":"Software Architecture and Design","ja":"ソフトウェアの構造と設計","desc":"大きなアプリを部品に分け、変更しやすく組み合わせる。","foundation":true},{"code":"CS 6340","en":"Software Analysis","ja":"ソフトウェア解析","desc":"プログラムの動きを調べ、誤りや予想外の振る舞いを見つける。","foundation":true},{"code":"CS 6400","en":"Database Systems Concepts and Design","ja":"データベースの概念と設計","desc":"回答者・質問・回答のような情報を、矛盾なく保存・検索できる構造にする。","foundation":true},{"code":"CS 6422","en":"Database System Implementation","ja":"データベースの内部実装","desc":"データの格納や問い合わせ処理を、データベースの内部から考える。","foundation":true},{"code":"CS 8803 O08","en":"Compilers - Theory and Practice","ja":"コンパイラの理論と実践","desc":"人が書いたコードを、コンピュータが実行できる形に変換する。","foundation":true}]},{"id":"systems","title":"OS・クラウド・計算機","short":"OS・クラウド","labels":["OS・","クラウド"],"color":"#82a1fa","description":"1台の計算機、GPU、そして複数台のサーバーがどう仕事を分けるかを学ぶ。","courses":[{"code":"CS 6200","en":"Introduction to Operating Systems","ja":"OS入門","desc":"複数のプログラムにCPUやメモリを割り当てる仕組みを学ぶ。","foundation":true},{"code":"CS 6210","en":"Advanced Operating Systems","ja":"発展オペレーティングシステム","desc":"OSの設計上の選択が、性能や信頼性にどう影響するかを考える。","foundation":true},{"code":"CS 6211","en":"System Design for Cloud Computing","ja":"クラウドのシステム設計","desc":"複数の計算資源を使うクラウドサービスを設計する。","foundation":true},{"code":"CS 6250","en":"Computer Networks","ja":"コンピュータネットワーク","desc":"離れたコンピュータ間でデータがどの経路を通って届くかを学ぶ。","foundation":true},{"code":"CS 6290","en":"High Performance Computer Architecture","ja":"高性能コンピュータアーキテクチャ","desc":"CPUの構造と、処理を速くする設計を学ぶ。","foundation":true},{"code":"CS 6291","en":"Embedded Systems Optimization","ja":"組み込みシステムの最適化","desc":"計算能力や電力に制約のある機器で、処理を効率化する。","foundation":true},{"code":"CS 6675","en":"Advanced Internet Systems and Applications","ja":"発展インターネットシステムと応用","desc":"インターネット上の大規模なサービスを支える構成を学ぶ。","foundation":true},{"code":"CS 7210","en":"Distributed Computing","ja":"分散コンピューティング","desc":"複数の計算機が通信し、一つのサービスとして正しく動く仕組みを学ぶ。","foundation":true},{"code":"CS 7240","en":"Modern Internet Research Methods","ja":"インターネット計測の研究法","desc":"通信網で何が起きているかを測る研究手法を扱う。","foundation":false},{"code":"CS 7295","en":"GPU Hardware and Software","ja":"GPUのハードウェアとソフトウェア","desc":"多数の計算を並行して処理するGPUの設計と使い方を学ぶ。","foundation":true},{"code":"CS 7400","en":"Intro to Quantum Computing","ja":"量子コンピューティング入門","desc":"量子ビットや量子回路で、どのように計算を表現するか学ぶ。","foundation":true},{"code":"CS 8803 O20","en":"Quantum Hardware","ja":"量子ハードウェア","desc":"量子計算を物理装置として実現するための技術を学ぶ。","foundation":false},{"code":"CS 8803 O25","en":"Advanced Wireless Networks","ja":"発展ワイヤレスネットワーク","desc":"無線通信ネットワークの設計と性能を考える。","foundation":false},{"code":"CSE 6220","en":"Intro to High-Performance Computing","ja":"高性能計算入門","desc":"大きな計算を分割し、並列処理で高速化する。","foundation":true}]},{"id":"robotics","title":"ロボット・画像・ゲーム","short":"ロボット・画像","labels":["ロボット","画像・ゲーム"],"color":"#f59f85","description":"画像から世界を読み取る、物体の動きを描く、ロボットを目的地に動かす。","courses":[{"code":"CS 7638","en":"Robotics: AI Techniques (formerly CS 8803 O01)","ja":"ロボットのためのAI","desc":"センサーの誤差を踏まえて現在地を推定し、移動経路や動きを決める。","foundation":true},{"code":"CS 7639","en":"Cyber-Physical Design and Analysis (formerly CS 8803 O09)","ja":"サイバーフィジカルシステムの設計","desc":"計算機と、センサーや物理機器を結び付けたシステムをモデル化する。","foundation":true},{"code":"CS 6476","en":"Computer Vision","ja":"コンピュータビジョン","desc":"画像や映像から、形や動きなどの情報を読み取る。","foundation":true},{"code":"CS 6475","en":"Computational Photography","ja":"コンピュテーショナルフォトグラフィ","desc":"カメラで得た情報に計算を加え、写真の表現を広げる。","foundation":true},{"code":"CS 6491","en":"Foundations of Computer Graphics","ja":"コンピュータグラフィックスの基礎","desc":"物体・形状・視点を計算機の中で表し、画像として描く。","foundation":true},{"code":"CS 7496","en":"Computer Animation","ja":"コンピュータアニメーション","desc":"時間とともに変化する動きや形を計算して映像にする。","foundation":true},{"code":"CS 8803 O27","en":"Computer Graphics in the AI Era","ja":"AI時代のコンピュータグラフィックス","desc":"画像生成・描画とAIが交わる技術を扱う。","foundation":false},{"code":"CS 6457","en":"Video Game Design","ja":"ビデオゲーム設計","desc":"プレーヤーの操作やゲーム内のルールを設計し、遊べる形にする。","foundation":true},{"code":"CS 7632","en":"Game AI","ja":"ゲームAI","desc":"ゲーム内のキャラクターがどこへ進み、どう振る舞うかを設計する。","foundation":true}]},{"id":"security","title":"セキュリティ・政策","short":"セキュリティ","labels":["セキュリティ","政策"],"color":"#72cfd9","description":"情報や利用者を守る仕組みを、技術・運用・政策の各面から学ぶ。","courses":[{"code":"CS 6035","en":"Introduction to Information Security","ja":"情報セキュリティ入門","desc":"情報システムを守るための共通概念を学ぶ。","foundation":true},{"code":"CS 6238","en":"Secure Computer Systems","ja":"安全なコンピュータシステム","desc":"システムの設計段階からアクセス制御などを考える。","foundation":true},{"code":"CS 6260","en":"Applied Cryptography","ja":"応用暗号","desc":"情報の機密性や真正性を保つ仕組みを学ぶ。","foundation":true},{"code":"CS 6261","en":"Security Operations and Incident Response","ja":"セキュリティ運用とインシデント対応","desc":"組織で異常を見つけ、復旧を進める体制を学ぶ。","foundation":false},{"code":"CS 6262","en":"Network Security","ja":"ネットワークセキュリティ","desc":"通信ネットワークを保護する考え方を学ぶ。","foundation":true},{"code":"CS 6263","en":"Intro to Cyber Physical Systems Security (formerly CS 8803 O07)","ja":"サイバーフィジカルシステムの安全性","desc":"デジタル制御と物理機器が結び付く設備の保護を扱う。","foundation":true},{"code":"CS 6264","en":"Information Security Lab - System and Network Defenses (formerly CS 8803 O11)","ja":"システム・ネットワーク防御実習","desc":"システムや通信網を守る技術を実習で学ぶ。","foundation":true},{"code":"CS 6265","en":"Information Security Lab","ja":"情報セキュリティ実習","desc":"計算機の安全性を実習形式で学ぶ。","foundation":false},{"code":"CS 6271","en":"Cybersecurity of Drones","ja":"ドローンのサイバーセキュリティ","desc":"無人航空機に固有の情報保護と安全性を扱う。","foundation":false},{"code":"CS 6747","en":"Advanced Malware Analysis","ja":"マルウェア解析・発展","desc":"不審なソフトウェアの振る舞いを分析し、防御に役立てる。","foundation":false},{"code":"CS 8803 O34","en":"Human Dimension of Cybersecurity","ja":"サイバーセキュリティと人間","desc":"人の判断や組織の行動が情報保護にどう関係するかを考える。","foundation":false},{"code":"ECE 8843","en":"Side-Channels and Their Role in Cybersecurity","ja":"サイドチャネルと情報保護","desc":"計算機の物理的な動作と情報漏えいの関係を学ぶ。","foundation":false},{"code":"INTA 6450","en":"Data Analytics & Security","ja":"データ分析とセキュリティ","desc":"安全保障やセキュリティに関わるデータの分析を扱う。","foundation":false},{"code":"PUBP 6725","en":"Information Security Policies","ja":"情報セキュリティ政策","desc":"組織や社会が情報を守るための方針・制度を考える。","foundation":false},{"code":"PUBP 8823","en":"Geopolitics of Cybersecurity","ja":"サイバーセキュリティの地政学","desc":"各国の関係や政策からサイバー問題を捉える。","foundation":false}]},{"id":"health","title":"健康・医療","short":"健康・医療","labels":["健康・医療"],"color":"#ee9cc5","description":"健康データを測り、医療の現場で役立つ情報にする。","courses":[{"code":"CS 6435","en":"Digital Health Equity","ja":"デジタルヘルスと公平性","desc":"デジタル技術の恩恵を受けやすい人と、届きにくい人の差を考える。","foundation":true},{"code":"CS 6440","en":"Intro to Health Informatics","ja":"医療情報学入門","desc":"医療で発生する情報を、診療や支援に使える形に整える。","foundation":true},{"code":"CS 7711","en":"Health Sensing and Interventions","ja":"健康状態の計測と介入","desc":"センサーを使って健康状態を捉え、行動や支援につなげる。","foundation":true},{"code":"CSE 6250","en":"Big Data for Health Informatics","ja":"医療ビッグデータ","desc":"多数の医療記録などを計算機で処理し、パターンを分析する。","foundation":true}]},{"id":"business","title":"マーケティング・経営・法","short":"マーケ・経営","labels":["マーケ・","経営"],"color":"#bcce80","description":"技術を事業にする方法や、顧客に届く経路を考える。","courses":[{"code":"MGT 6311","en":"Digital Marketing","ja":"デジタルマーケティング","desc":"検索広告・SNS・メールなどをどう組み合わせ、顧客と接点を持つか考える。","foundation":false},{"code":"CS 8803 O17","en":"Global Entrepreneurship","ja":"グローバル起業","desc":"国際的な環境で、技術やアイデアを事業にしていく過程を扱う。","foundation":false},{"code":"CS 8803 ORO","en":"Management & Leadership in Computing","ja":"コンピューティング分野の経営とリーダーシップ","desc":"技術チームを率い、組織として意思決定する方法を考える。","foundation":false},{"code":"MGT 8813","en":"Financial Modeling","ja":"金融モデリング","desc":"金融上の判断を、数値とモデルを使って検討する。","foundation":false},{"code":"CS 8803 O15","en":"Introduction to Computer Law","ja":"コンピュータ法入門","desc":"ソフトウェアやデータに関わる法律上の論点を扱う。","foundation":false}]}];
+
+'use strict';
+const get = id => document.getElementById(id);
+const courses = groups.flatMap(group => group.courses.map(course => ({...course, group})));
+const slug = code => code.toLowerCase().replaceAll(' ', '-');
+const state = {group:null,course:null,mode:'map',query:'',only:false};
+let visibleMap = null;
+let lastSize = '';
+const ns = 'http://www.w3.org/2000/svg';
+function svg(tag, attrs, text) {
+  const node=document.createElementNS(ns,tag);
+  Object.entries(attrs||{}).forEach(([key,value])=>node.setAttribute(key,value));
+  if(text!==undefined) node.textContent=text;
+  return node;
+}
+function el(tag,className,text) {
+  const node=document.createElement(tag);
+  if(className) node.className=className;
+  if(text!==undefined) node.textContent=text;
+  return node;
+}
+function button(className,handler) {
+  const node=el('button',className);
+  node.type='button';node.addEventListener('click',handler);return node;
+}
+const shortTitles={'CS 6300':'開発プロセス','CS 6310':'設計・構造','CS 6340':'ソフト解析','CS 6400':'DB設計','CS 6422':'DB内部実装','CS 6515':'アルゴリズム','CS 6750':'人間とUI','CS 6795':'認知科学','CS 7280':'ネットワーク科学','CS 7641':'機械学習','CS 7642':'強化学習','CS 7643':'深層学習','CS 7650':'自然言語処理','CS 7637':'知識ベースAI','CS 7646':'金融×機械学習','CS 6603':'AIと倫理','ISYE 6420':'ベイズ統計','CS 7638':'ロボットAI','CS 8803 O08':'コンパイラ','CS 8803 ORO':'技術組織の経営','CS 6250':'通信ネットワーク','CSE 6242':'データ可視化','CS 6435':'医療の公平性','CS 6475':'計算写真','CS 6211':'クラウド設計','CS 6290':'高性能CPU','CS 7295':'GPU','CS 6200':'OS入門','CS 6210':'発展OS','CS 6264':'防御実習','CS 6261':'事故対応','CS 6263':'物理機器の保護','CS 6271':'ドローンの保護','CS 8803 O34':'人と安全','ECE 8843':'サイドチャネル','CS 8803 O15':'コンピュータ法','CS 8803 O17':'グローバル起業','CS 8803 O24':'研究入門','CS 7240':'通信網の計測','CS 7639':'物理系の制御','CS 8803 O27':'AIとCG','ISYE 6525':'高次元データ','CSE 6742':'意思決定の模擬','ISYE 6644':'シミュレーション','ISYE 6669':'数理最適化','CS 7711':'健康の計測','CSE 6250':'医療データ','CS 8803 O25':'無線通信','CS 8803 O20':'量子ハード','CS 6291':'組み込み最適化','CS 6675':'ネット応用','CSE 6220':'高性能計算','CS 7470':'モバイル計算','CS 6150':'社会課題と技術','CS 6457':'ゲーム設計','CS 6491':'CGの基礎','MGT 6311':'デジタル販促','CS 6265':'情報保護実習','PUBP 8823':'サイバー地政学'};
+const direct={'CS 6750':'cs-6750-human-computer-interaction','CS 6795':'cs-6795-introduction-cognitive-science','CS 7280':'cs-7280-network-science','CS 7641':'cs-7641-machine-learning','CS 7642':'cs-7642-reinforcement-learning','CS 7643':'cs-7643-deep-learning','CS 7650':'cs-7650-natural-language','ISYE 6420':'isye-6420-bayesian-statistics','MGT 6311':'mgt-6311-digital-marketing','CS 8803 O24':'cs-8803-o24-intro-research','CS 7240':'cs-7240-modern-internet-research-methods','CSE 6242':'cse-6242-data-and-visual-analytics','CS 7638':'cs-7638-robotics-ai-techniques','CS 6515':'cs-6515-intro-graduate-algorithms'};
+function normalize(text){return text.normalize('NFKC').toLowerCase().replace(/\s+/g,'')}
+function matches(c){
+  if(state.only&&!c.foundation)return false;
+  const hay=normalize([c.code,c.en,c.ja,c.desc,c.group.title,shortTitles[c.code]||''].join(' '));
+  return state.query.trim().split(/[\s　]+/).every(term=>hay.includes(normalize(term)));
+}
+function route(group,course){
+ const hash=course?'#course/'+slug(course.code):group?'#field/'+group.id:'';
+ const params=new URLSearchParams(location.search);
+ if(state.query)params.set('q',state.query);else params.delete('q');
+ if(state.only)params.set('foundation','1');else params.delete('foundation');
+ if(state.mode==='list')params.set('view','list');else params.delete('view');
+ const query=params.toString();
+ const url=location.pathname+(query?'?'+query:'')+hash;
+ if(location.pathname+location.search+location.hash!==url)history.pushState(null,'',url);
+ state.group=group;state.course=course;render();
+}
+function restore(){
+ const p=new URLSearchParams(location.search);
+ state.query=p.get('q')||'';state.only=p.get('foundation')==='1';state.mode=p.get('view')==='list'?'list':'map';
+ const [kind,key]=location.hash.slice(1).split('/');
+ state.course=kind==='course'?courses.find(c=>slug(c.code)===key)||null:null;
+ state.group=state.course?.group||(kind==='field'?groups.find(g=>g.id===key):null)||null;
+ get('query').value=state.query;get('only').checked=state.only;render();
+}
+function syncFilters(){
+ const p=new URLSearchParams();
+ if(state.query)p.set('q',state.query);if(state.only)p.set('foundation','1');if(state.mode==='list')p.set('view','list');
+ const hash=state.course?'#course/'+slug(state.course.code):state.group?'#field/'+state.group.id:'';
+ const query=p.toString();history.replaceState(null,'',location.pathname+(query?'?'+query:'')+hash);render();
+}
+function reset(){state.query='';state.only=false;get('query').value='';get('only').checked=false;route(null,null)}
+function selectField(g){route(g,null);if(innerWidth<=700)get('canvas').parentElement.scrollIntoView({block:'start',behavior:'instant'});}
+function selectCourse(c){
+ route(c.group,c);
+ if(innerWidth<=700)get('side').scrollIntoView({block:'start',behavior:'instant'});
+}
+function mix(hex,weight,base){
+ const values=[1,3,5].map((pos,i)=>Math.round(parseInt(hex.slice(pos,pos+2),16)*weight+base[i]*(1-weight)));
+ return 'rgb('+values.join(',')+')';
+}
+function packed(items,w,h){
+ // Pack circles along the edge of the current cluster, preferring its viewport aspect ratio.
+ const nodes=items.map((a,i)=>({...a,sourceIndex:i,r:a.radius})).sort((a,b)=>b.r-a.r||a.sourceIndex-b.sourceIndex);
+ const placed=[];
+ let bounds={left:0,right:0,top:0,bottom:0};
+ for(const n of nodes){
+  if(!placed.length){n.x=0;n.y=0;bounds={left:-n.r,right:n.r,top:-n.r,bottom:n.r};placed.push(n);continue}
+  let best=null;
+  for(const anchor of placed){
+   for(let step=0;step<96;step++){
+    const angle=step*Math.PI/48, distance=n.r+anchor.r+5;
+    const x=anchor.x+distance*Math.cos(angle),y=anchor.y+distance*Math.sin(angle);
+    if(placed.some(old=>Math.hypot(x-old.x,y-old.y)<n.r+old.r+4.9))continue;
+    const left=Math.min(bounds.left,x-n.r),right=Math.max(bounds.right,x+n.r),top=Math.min(bounds.top,y-n.r),bottom=Math.max(bounds.bottom,y+n.r);
+    const W=right-left,H=bottom-top;
+    const score=Math.max(W/(w/h),H)+.1*(W/(w/h)+H)+.006*Math.hypot(x,y);
+    if(!best||score<best.score){best={x,y,left,right,top,bottom,score}}
+   }
+  }
+  if(!best){best={x:bounds.right+n.r+5,y:0,left:bounds.left,right:bounds.right+2*n.r+5,top:Math.min(bounds.top,-n.r),bottom:Math.max(bounds.bottom,n.r)}}
+  n.x=best.x;n.y=best.y;bounds=best;placed.push(n);
+ }
+ const bw=bounds.right-bounds.left,bh=bounds.bottom-bounds.top;
+ const margin=w<480?9:16;
+ const scale=Math.min((w-margin*2)/bw,(h-margin*2)/bh,items.length===1?1.65:3.8);
+ return placed.map(n=>({...n,x:w/2+(n.x-(bounds.left+bounds.right)/2)*scale,y:h/2+(n.y-(bounds.top+bounds.bottom)/2)*scale,r:n.r*scale}));
+}
+function linesFor(c){
+ const name=shortTitles[c.code]||c.ja.replace(/（.*?）/g,'');
+ if(name.length<=6)return [name];
+ const mid=Math.ceil(name.length/2);
+ return [name.slice(0,mid),name.slice(mid)];
+}
+function renderMap(){
+ const root=get('chart');if(!visibleMap||get('canvas').hidden)return;
+ const box=root.getBoundingClientRect(),w=Math.max(box.width,250),h=Math.max(box.height,250);
+ const sig=w+','+h+','+visibleMap.map(n=>n.key+':'+n.meta).join(';')+','+(state.course?.code||'');
+ if(sig===lastSize)return;lastSize=sig;
+ root.replaceChildren();root.setAttribute('viewBox','0 0 '+w+' '+h);
+ const defs=svg('defs');root.append(defs);
+ for(const group of groups){
+  const grad=svg('radialGradient',{id:'grad-'+group.id,cx:'.33',cy:'.23',r:'.88'});
+  grad.append(svg('stop',{offset:'0%','stop-color':mix(group.color,.61,[24,31,53])}),svg('stop',{offset:'65%','stop-color':mix(group.color,.32,[15,23,41])}),svg('stop',{offset:'100%','stop-color':mix(group.color,.15,[13,20,37])}));defs.append(grad);
+ }
+ for(const n of packed(visibleMap,w,h)){
+  const node=svg('g',{class:'bubble',role:'button',tabindex:'0',transform:'translate('+n.x+' '+n.y+')','aria-label':n.a11y,'data-key':n.key});
+  node.append(svg('title',{},n.a11y));
+  const active=state.course&&state.course.code===n.key;
+  node.append(svg('circle',{r:n.r,fill:'url(#grad-'+n.group.id+')',stroke:active?'white':n.group.color,'stroke-opacity':active?1:.82,'stroke-width':active?3:1.3}));
+  const fs=Math.min(w<480?16:22,n.r*.32,(n.r*1.63)/Math.max(2,...n.labels.map(t=>Array.from(t).reduce((s,ch)=>s+(/[^\x00-\xff]/.test(ch)?1:.61),0))));
+  const lh=fs*1.19,meta=Math.min(w<480?11:13,n.r*.22);
+  const total=(n.labels.length-1)*lh+fs+meta+4;
+  const first=-total/2+fs*.84;
+  n.labels.forEach((line,i)=>node.append(svg('text',{y:first+i*lh,'font-size':fs},line)));
+  node.append(svg('text',{class:'count',y:first+(n.labels.length-1)*lh+meta+5,'font-size':meta},n.meta));
+  node.addEventListener('click',n.go);node.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();n.go()}});
+  root.append(node);
+ }
+}
+function makeRow(label,meta,color,onClick,code){
+ const node=button('sideRow',onClick),dot=el('span','dot');node.style.setProperty('--c',color);
+ const name=el('span','rowlabel');if(code)name.append(el('span','meta',code));name.append(document.createTextNode(label));
+ node.append(dot,name,el('span',code?'tags':'meta',meta));return node;
+}
+function fillSide(available,visibleGroups){
+ const body=get('sideBody');body.replaceChildren();body.className='sidebody';
+ const course=state.course,group=state.group,title=get('sideTitle'),count=get('sideCount');body.scrollTop=0;
+ if(course){
+  title.textContent='科目の詳細';count.textContent='';
+  const back=button('backlink',()=>selectField(course.group));back.textContent='‹ 分野の科目に戻る';
+  const groupTag=el('div','subject-label',course.group.title);groupTag.style.setProperty('--c',course.group.color);
+  const line=el('div','statusLine');line.append(el('span','', '指定基礎科目'),el('b','',course.foundation?'対象':'対象外'));
+  const source=el('a','source',direct[course.code]?'大学公式の科目ページ':'大学公式の科目一覧');source.href='https://omscs.gatech.edu/'+(direct[course.code]||'current-courses');source.target='_blank';source.rel='noopener noreferrer';
+  body.append(back,el('div','detailcode',course.code),groupTag,el('h3','',course.ja),el('p','en',course.en),el('p','desc',course.desc),line,source);return;
+ }
+ if(group){
+  title.textContent='分野の科目';count.textContent=available.length+' 科目';body.classList.add('courseRows');
+  const sub=el('div','subject-label',group.title);sub.style.setProperty('--c',group.color);
+  body.append(sub,el('p','',group.description));
+  for(const c of available)body.append(makeRow(c.ja,c.foundation?'★':'',group.color,()=>selectCourse(c),c.code));return;
+ }
+ title.textContent=state.query?'検索結果':'分野一覧';count.textContent=state.query?available.length+' 科目':visibleGroups.length+' 分野';
+ if(state.query){
+  body.classList.add('courseRows');
+  for(const c of available)body.append(makeRow(c.ja,c.foundation?'★':'',c.group.color,()=>selectCourse(c),c.code));
+ }else{
+  for(const [g,cs] of visibleGroups)body.append(makeRow(g.title,cs.length+' 科目',g.color,()=>selectField(g)));
+ }
+}
+function render(){
+ const group=state.group,available=courses.filter(c=>(!group||c.group===group)&&matches(c));
+ const groupMap=groups.map(g=>[g,available.filter(c=>c.group===g)]).filter(pair=>pair[1].length);
+ const home=get('home'),trail=get('trail');
+ home.disabled=!(group||state.query||state.only);home.classList.toggle('can',!home.disabled);
+ trail.replaceChildren();if(group){trail.append(el('span','sep',' / '));const child=button('crumb can',()=>selectField(group));child.textContent=group.short;trail.append(child);if(state.course)trail.append(document.createTextNode(' / '+state.course.code))}
+ else if(state.query){trail.textContent=' / 検索結果'}
+ const isList=state.mode==='list',empty=available.length===0;
+ get('mapMode').setAttribute('aria-pressed',String(!isList));get('listMode').setAttribute('aria-pressed',String(isList));get('clear').hidden=!state.query;
+ get('canvas').hidden=isList||empty;get('list').hidden=!isList||empty;get('noresults').hidden=!empty;
+ const byField=!group&&(!state.query||available.length>20);
+ visibleMap=byField?groupMap.map(([g,cs])=>({key:g.id,group:g,labels:g.labels,meta:cs.length+' 科目',radius:Math.sqrt(cs.length)*13,a11y:g.title+' '+cs.length+'科目',go:()=>selectField(g)})):available.map(c=>({key:c.code,group:c.group,labels:linesFor(c),meta:c.code,radius:32,a11y:c.code+' '+c.ja,go:()=>selectCourse(c)}));
+ if(!isList&&!empty)renderMap();
+ const list=get('list');list.replaceChildren();
+ if(isList&&!empty){
+  for(const [g,cs] of groupMap){
+   const h=el('h3','',g.title+'（'+cs.length+'）');h.style.setProperty('--c',g.color);list.append(h);
+   for(const c of cs){const row=makeRow(c.ja,c.foundation?'★':'',g.color,()=>selectCourse(c),c.code);row.classList.add('listCourse');list.append(row)}
+  }
+ }
+ const advice=empty?'条件に一致する科目はありません。':isList?'科目を選ぶと内容を表示します。':byField?'円の面積は該当する科目数を表します。':'科目の円を選ぶと、学ぶ内容を表示します。';
+ get('caption').textContent=(group?group.short:groupMap.length+' 分野')+' · '+available.length+' 科目　'+advice;
+ fillSide(available,groupMap);
+}
+get('home').onclick=()=>{if(state.group){route(null,null)}else{reset()}};
+get('brand').onclick=e=>{e.preventDefault();reset();window.scrollTo({top:0,behavior:'instant'})};
+get('reset').onclick=reset;
+get('query').addEventListener('input',e=>{state.query=e.target.value;state.group=null;state.course=null;syncFilters()});
+get('clear').onclick=()=>{get('query').value='';state.query='';state.group=null;state.course=null;syncFilters();get('query').focus()};
+get('only').onchange=e=>{state.only=e.target.checked;if(state.course&&!matches(state.course))state.course=null;syncFilters()};
+for(const mode of ['map','list'])get(mode+'Mode').onclick=()=>{state.mode=mode;syncFilters()};
+get('help').onclick=()=>get('guide').showModal();
+get('guide').onclick=e=>{if(e.target===get('guide')){const b=get('guide').getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)get('guide').close()}};
+window.addEventListener('popstate',restore);new ResizeObserver(()=>renderMap()).observe(get('chart'));restore();
+</script></body></html>
